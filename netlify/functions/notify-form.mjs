@@ -1,3 +1,5 @@
+import { checkSubmission } from './lib/form-guard.mjs';
+
 /**
  * Netlify Function: notify-form
  *
@@ -68,9 +70,10 @@ export default async (request) => {
       });
     }
 
-    // Spam check: reject gibberish names or messages — no email sent to Liz
-    if (looksLikeSpam(name) || looksLikeSpam(body.message) || looksLikeSpam(body.aboutBusiness)) {
-      console.warn('Spam blocked (notify-form):', JSON.stringify({ email, name, source }));
+    // Spam check: server-side bot guard, then gibberish — no email sent to Liz
+    const guard = await checkSubmission(body, request);
+    if (!guard.ok || looksLikeSpam(name) || looksLikeSpam(body.message) || looksLikeSpam(body.aboutBusiness)) {
+      console.warn('Spam blocked (notify-form):', JSON.stringify({ email, name, source, reason: guard.reason || 'gibberish' }));
       // Return 200 so bots think it worked
       return new Response(JSON.stringify({ success: true }), { status: 200, headers });
     }

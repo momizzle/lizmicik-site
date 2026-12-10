@@ -1,3 +1,5 @@
+import { checkSubmission } from './lib/form-guard.mjs';
+
 /**
  * Netlify Function: subscribe-kit
  *
@@ -74,9 +76,10 @@ export default async (request) => {
       });
     }
 
-    // Spam check: reject gibberish names or messages
-    if (looksLikeSpam(name) || looksLikeSpam(message)) {
-      console.warn('Spam blocked (subscribe-kit):', JSON.stringify({ email, name, source }));
+    // Spam check: server-side bot guard, then gibberish names or messages
+    const guard = await checkSubmission(body, request);
+    if (!guard.ok || looksLikeSpam(name) || looksLikeSpam(message)) {
+      console.warn('Spam blocked (subscribe-kit):', JSON.stringify({ email, name, source, reason: guard.reason || 'gibberish' }));
       // Return 200 so bots think it worked — no Kit subscriber created
       return new Response(JSON.stringify({ success: true }), {
         status: 200,
