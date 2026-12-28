@@ -332,6 +332,9 @@
         /* Fade-in */
         .fade-in { opacity: 0; animation: fadeIn 0.6s ease-in forwards; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        /* Phones: stop wide code samples and tables from stretching the page */
+        .blog-layout > * { min-width: 0; }
+        @media (max-width: 420px) { .comparison-table { table-layout: fixed; width: 100%; } .comparison-table th, .comparison-table td { padding-left: 0.5rem; padding-right: 0.5rem; font-size: 0.82rem; overflow-wrap: anywhere; } }
     </style>
 </head>
 <body>
