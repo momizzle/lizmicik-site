@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script async src="https://www.googletagmanager.com/gtag/js?id=G-B9S40S2SKG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B9S40S2SKG');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What an AI Readiness Audit Looks Like | Liz Micik</title>
+    <link rel="canonical" href="https://lizmicik.com/ai-readiness-audit">
+    <meta name="description" content="A real, redacted AI readiness audit from Liz Micik: what she checks, what she found for one client, and the finished files a team gets to fix it.">
+    <meta name="author" content="Liz Micik">
+    <!-- Open Graph -->
+    <meta property="og:title" content="What an AI readiness audit looks like">
+    <meta property="og:description" content="A real, redacted AI readiness audit from Liz Micik: what she checks, what she found for one client, and the finished files a team gets to fix it.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://lizmicik.com/ai-readiness-audit">
+    <meta property="og:image" content="https://lizmicik.com/images/headshot.jpg">
+    <meta property="og:image:alt" content="Liz Micik">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://lizmicik.com/ai-readiness-audit#webpage",
+      "url": "https://lizmicik.com/ai-readiness-audit",
+      "name": "What an AI readiness audit looks like",
+      "description": "A real, redacted AI readiness audit from Liz Micik: what she checks, what she found for one client, and the finished files a team gets to fix it.",
+      "isPartOf": {
+        "@id": "https://lizmicik.com/#website"
+      },
+      "author": {
+        "@id": "https://lizmicik.com/#person"
+      },
+      "mainEntity": {
+        "@id": "https://lizmicik.com/ai-readiness-audit#sample"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://lizmicik.com/ai-readiness-audit#sample",
+      "name": "AI readiness audit: redacted work sample",
+      "description": "Excerpts from a client audit scored on the Find / Understand / Trust / Use framework, with sample HTML and schema.",
+      "creator": {
+        "@id": "https://lizmicik.com/#person"
+      },
+      "about": {
+        "@id": "https://lizmicik.com/#framework"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lizmicik.com/#person",
+      "name": "Liz Micik",
+      "url": "https://lizmicik.com",
+      "jobTitle": "SEO & AI Search Leader"
+    }
+  ]
+}
+    </script>
+    <style>
+        :root {
+            --cream: #FAFAF7;
+            --cream-dark: #FAF8F5;
+            --slate: #2C3038;
+            --slate-mid: #545B6A;
+            --accent-amber: #C4956A;
+            --accent-teal: #5B7C5E;
+            --accent-sage: #8B9A7E;
+            --hero-brown: #6B3D2E;
+            --text-primary: #2C3038;
+            --text-secondary: #545B6A;
+            --font-heading: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --content-width: 720px;
+            --wide-width: 960px;
+            --section-padding: clamp(2.5rem, 5vw, 4.5rem);
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { font-size: 16px; scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+        body {
+            font-family: var(--font-body);
+            font-weight: 400;
+            line-height: 1.7;
+            color: var(--text-primary);
+            background-color: var(--cream);
+        }
+        img { max-width: 100%; height: auto; display: block; }
+        a { color: #C4956A; text-decoration: none; transition: color 0.2s ease; }
+        a:hover { color: #3D6B4E; }
+        h1, h2, h3 { font-family: var(--font-heading); font-weight: 600; line-height: 1.25; }
+        h1 { font-size: clamp(2rem, 5vw, 2.8rem); letter-spacing: -0.02em; margin-bottom: 1rem; }
+        h2 { font-size: clamp(1.4rem, 3vw, 1.8rem); letter-spacing: -0.01em; margin-bottom: 1.25rem; margin-top: 2.5rem; }
+        h3 { font-size: clamp(1.1rem, 2.2vw, 1.3rem); margin-bottom: 0.75rem; }
+        p { margin-bottom: 1.25rem; font-size: clamp(0.95rem, 1.8vw, 1.05rem); }
+        p:last-child { margin-bottom: 0; }
+
+        /* Navigation */
+        .nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+            background-color: rgba(250, 250, 247, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(44, 48, 56, 0.06);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .nav--hidden { transform: translateY(-100%); }
+        .nav--shadow { box-shadow: 0 1px 8px rgba(44, 48, 56, 0.06); }
+        .nav-inner {
+            max-width: var(--wide-width);
+            margin: 0 auto;
+            padding: 0.9rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-name {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            letter-spacing: -0.01em;
+        }
+        .nav-name a { color: var(--text-primary); }
+        .nav-name a:hover { color: var(--text-primary); }
+        .nav-links {
+            display: flex;
+            gap: 1.75rem;
+            list-style: none;
+        }
+        .nav-links a {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            letter-spacing: 0.02em;
+            text-transform: uppercase;
+            transition: color 0.2s ease;
+        }
+        .nav-links a:hover { color: var(--text-primary); }
+        .nav-cta {
+            background: var(--accent-teal);
+            color: #fff !important;
+            padding: 0.45rem 1.1rem;
+            border-radius: 6px;
+            font-weight: 600;
+            text-transform: none !important;
+            letter-spacing: 0 !important;
+            font-size: 0.82rem !important;
+        }
+        .nav-cta:hover {
+            background: #4A6B4D;
+            color: #fff !important;
+        }
+        /* Services dropdown */
+        .nav-item.has-dropdown { position: relative; }
+        .nav-caret { font-size: 0.7em; margin-left: 0.15rem; transition: transform 0.2s ease; display: inline-block; }
+        .nav-item.has-dropdown:hover .nav-caret,
+        .nav-item.has-dropdown:focus-within .nav-caret { transform: rotate(180deg); }
+        .nav-dropdown {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            min-width: 260px;
+            margin: 0;
+            padding: 0.45rem 0;
+            list-style: none;
+            background: rgba(250, 250, 247, 0.98);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(44, 48, 56, 0.06);
+            border-radius: 6px;
+            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+            z-index: 100;
+        }
+        .nav-item.has-dropdown:hover .nav-dropdown,
+        .nav-item.has-dropdown:focus-within .nav-dropdown { display: block; }
+        .nav-dropdown li { padding: 0; }
+        .nav-dropdown a {
+            display: block;
+            padding: 0.55rem 1.2rem;
+            white-space: nowrap;
+            text-transform: none !important;
+            letter-spacing: 0 !important;
+            font-size: 0.9rem !important;
+        }
+        .nav-dropdown a:hover { background: rgba(44, 48, 56, 0.04); }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+        .nav-toggle span {
+            display: block;
+            width: 22px;
+            height: 2px;
+            background-color: var(--text-primary);
+            margin: 5px 0;
+            transition: all 0.3s ease;
+        }
+
+        /* Page header */
+        .page-header {
+            padding: calc(var(--section-padding) + 2rem) 1.5rem 2rem;
+            text-align: center;
+            background-color: var(--cream);
+        }
+        .page-header-inner {
+            max-width: var(--content-width);
+            margin: 0 auto;
+        }
+        .page-header .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--accent-amber);
+            margin-bottom: 1rem;
+        }
+        .page-header p.intro {
+            font-size: clamp(1.05rem, 2.2vw, 1.2rem);
+            color: var(--text-secondary);
+            max-width: 620px;
+            margin: 0 auto;
+        }
+
+        /* Profile block */
+        .profile {
+            padding: 2rem 1.5rem var(--section-padding);
+        }
+        .profile-inner {
+            max-width: var(--content-width);
+            margin: 0 auto;
+        }
+        .profile-photo-block {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 2.5rem;
+        }
+        .profile-photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            overflow: hidden;
+            background-color: var(--cream-dark);
+            border: 3px solid var(--cream-dark);
+        }
+        .profile-photo img { width: 100%; height: 100%; object-fit: cover; }
+        .profile-name {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-top: 1rem;
+            color: var(--text-primary);
+            text-align: center;
+        }
+        .profile-title {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-top: 0.25rem;
+            text-align: center;
+        }
+        .profile-body p { color: var(--text-secondary); }
+        .profile-body > p:first-of-type {
+            color: var(--text-primary);
+            font-size: clamp(1.05rem, 2vw, 1.15rem);
+        }
+        .profile-emphasis {
+            font-family: var(--font-heading);
+            font-style: italic;
+            font-size: clamp(1rem, 2vw, 1.1rem);
+            color: var(--text-primary) !important;
+        }
+        .profile-list {
+            list-style: none;
+            padding: 0;
+            margin: 0.5rem 0 1.5rem 0;
+        }
+        .profile-list li {
+            position: relative;
+            padding-left: 1.6rem;
+            margin-bottom: 0.6rem;
+            font-size: clamp(0.93rem, 1.7vw, 1.02rem);
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        .profile-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.5em;
+            width: 10px;
+            height: 5px;
+            border-left: 2px solid var(--accent-amber);
+            border-bottom: 2px solid var(--accent-amber);
+            transform: rotate(-45deg);
+            opacity: 0.8;
+        }
+
+        /* About page section blocks (framework + credentials) */
+        .about-block {
+            padding: var(--section-padding) 1.5rem;
+        }
+        .about-block--white {
+            background-color: #fff;
+            border-top: 1px solid rgba(44, 48, 56, 0.06);
+            border-bottom: 1px solid rgba(44, 48, 56, 0.06);
+        }
+        .about-block-inner {
+            max-width: var(--content-width);
+            margin: 0 auto;
+        }
+        .about-block h2 {
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+        .about-block-intro {
+            color: var(--text-secondary);
+            margin-bottom: 1.75rem;
+            font-size: clamp(1rem, 1.9vw, 1.05rem);
+        }
+
+        /* Framework on About page */
+        .framework-layers-about {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.25rem;
+            margin-top: 0.5rem;
+        }
+        .framework-layer-about {
+            padding: 1.4rem 1.75rem;
+            background: var(--cream-dark);
+            border-left: 4px solid var(--accent-amber);
+            border-radius: 0 4px 4px 0;
+        }
+        .framework-layer-about--find { border-left-color: var(--accent-amber); }
+        .framework-layer-about--understand { border-left-color: var(--accent-teal); }
+        .framework-layer-about--trust { border-left-color: var(--hero-brown); }
+        .framework-layer-about--use { border-left-color: var(--accent-sage); }
+        .framework-layer-about h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 0.35rem;
+            color: var(--text-primary);
+            letter-spacing: -0.01em;
+        }
+        .framework-layer-about p {
+            color: var(--text-secondary);
+            font-size: 0.96rem;
+            margin-bottom: 0.6rem;
+            line-height: 1.6;
+        }
+        .framework-layer-about a {
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* Credentials block */
+        .credentials-body p {
+            color: var(--text-secondary);
+            line-height: 1.75;
+            font-size: clamp(0.98rem, 1.8vw, 1.05rem);
+        }
+        .credentials-appearance {
+            margin-top: 1.25rem;
+            padding-top: 1.1rem;
+            border-top: 1px solid rgba(44, 48, 56, 0.08);
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+        }
+        .credentials-appearance strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        /* Postscript */
+        .postscript {
+            max-width: var(--content-width);
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+        .postscript p {
+            font-style: italic;
+            margin-top: 2.5rem;
+            color: var(--text-secondary);
+            font-size: clamp(0.98rem, 1.8vw, 1.05rem);
+            padding: 0;
+            line-height: 1.75;
+        }
+        .postscript strong {
+            color: var(--text-primary);
+            font-style: normal;
+            font-weight: 700;
+            margin-right: 0.35rem;
+            letter-spacing: 0.03em;
+        }
+
+        /* What I'm building now section */
+        .building {
+            background-color: #fff;
+            padding: var(--section-padding) 1.5rem;
+            border-top: 1px solid rgba(44, 48, 56, 0.06);
+            border-bottom: 1px solid rgba(44, 48, 56, 0.06);
+        }
+        .building-inner {
+            max-width: var(--content-width);
+            margin: 0 auto;
+        }
+        .building h2 {
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+        .building-intro {
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            font-size: clamp(1rem, 2vw, 1.1rem);
+        }
+        .building-list {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            gap: 1.25rem;
+        }
+        .building-list li {
+            padding: 1.25rem 1.5rem;
+            background: var(--cream-dark);
+            border-left: 3px solid var(--accent-amber);
+        }
+        .building-list li strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+        .building-list li p {
+            margin-top: 0.4rem;
+            margin-bottom: 0;
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+        }
+
+        /* CTA strip */
+        .cta-strip {
+            padding: var(--section-padding) 1.5rem;
+            text-align: center;
+            background-color: var(--cream);
+        }
+        .cta-strip h2 {
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+        .cta-strip p {
+            color: var(--text-secondary);
+            max-width: 560px;
+            margin: 0 auto 2rem;
+            font-size: clamp(1rem, 2vw, 1.1rem);
+        }
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .cta-button {
+            display: inline-block;
+            padding: 0.85rem 1.6rem;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+        .cta-button--primary {
+            background: var(--accent-teal);
+            color: #fff !important;
+        }
+        .cta-button--primary:hover {
+            background: #4A6B4D;
+            color: #fff !important;
+            transform: translateY(-1px);
+        }
+        .cta-button--secondary {
+            background: transparent;
+            color: var(--text-primary) !important;
+            border: 1.5px solid var(--slate-mid);
+        }
+        .cta-button--secondary:hover {
+            border-color: var(--accent-amber);
+            color: var(--accent-amber) !important;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--slate);
+            color: #B8B5B0;
+            text-align: center;
+            padding: 2rem 1.5rem;
+            font-size: 0.85rem;
+        }
+        .footer a { color: #B8B5B0; }
+        .footer a:hover { color: #fff; }
+
+        /* Cookie banner */
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--slate);
+            color: #fff;
+            z-index: 200;
+            padding: 1rem 1.5rem;
+            font-size: 0.9rem;
+        }
+        .cookie-banner-inner {
+            max-width: var(--wide-width);
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+        .cookie-banner a { color: #fff; text-decoration: underline; }
+        .cookie-accept {
+            background: var(--accent-teal);
+            color: #fff;
+            border: none;
+            padding: 0.5rem 1.1rem;
+            border-radius: 6px;
+            font-family: var(--font-body);
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+        .cookie-accept:hover { background: #4A6B4D; }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .nav-toggle { display: block; }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                background: var(--cream);
+                padding: 1rem 1.5rem;
+                border-bottom: 1px solid rgba(44, 48, 56, 0.06);
+                gap: 1rem;
+            }
+            .nav-links.active { display: flex; }
+            /* Services dropdown: nested list on mobile */
+            .nav-dropdown {
+                display: block;
+                position: static;
+                min-width: 0;
+                padding: 0.25rem 0 0 1rem;
+                background: transparent;
+                backdrop-filter: none;
+                border: none;
+                box-shadow: none;
+            }
+            .nav-caret { display: none; }
+
+        }
+        @media (max-width: 640px) {
+            .cookie-banner-inner {
+                flex-direction: column;
+                text-align: center;
+                gap: 0.75rem;
+            }
+        }
+        /* ---- AI READINESS AUDIT work sample ---- */
+        .page-header { padding: 7rem 1.5rem 1rem; }
+        .page-header p.intro { max-width: 640px; }
+        .page-header h1 { text-wrap: balance; }
+        .about-block a { color: #8A5A2B; font-weight: 600; }
+        .about-block a:hover { color: #3D6B4E; }
+        .about-block p { color: var(--text-secondary); }
+        .wide { max-width: var(--wide-width); }
+        .lead { max-width: var(--content-width); }
+        .about-block h3 { margin-top: 2.75rem; }
+        .checks { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2.5rem; margin: 1.75rem 0; }
+        .checks > div { border-top: 3px solid var(--c); padding-top: 0.9rem; }
+        .checks h3 { margin: 0 0 0.35rem; }
+        .checks p { font-size: 0.97rem; }
+        .brief { background: #fff; border: 1px solid rgba(44,48,56,0.14); border-radius: 10px; overflow: hidden; margin-top: 1.75rem; }
+        .brief-bar { background: var(--slate); color: #F2EDE7; font-size: 0.85rem; font-weight: 500; padding: 0.75rem 1.5rem; }
+        .brief-body { padding: 1.75rem 1.5rem; }
+        .brief h4, .finding h4 { font-size: 1rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.9rem; }
+        .brief-body > h4 { margin-top: 2rem; }
+        .bar { display: grid; grid-template-columns: 10.5rem 1fr 3rem; align-items: center; gap: 0.9rem; margin-bottom: 0.6rem; font-size: 0.92rem; font-weight: 600; }
+        .bar i { display: block; height: 18px; border-radius: 4px; background: #EEE7DD; overflow: hidden; }
+        .bar b { display: block; height: 100%; background: var(--accent-teal); }
+        .bar span:last-child { text-align: right; }
+        .scores { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+        .scores strong { display: block; }
+        .scores p { font-size: 0.92rem; line-height: 1.55; margin: 0.5rem 0 0; }
+        .tag { display: inline-block; font-size: 0.8rem; font-weight: 700; padding: 0.1rem 0.6rem; border-radius: 4px; margin-top: 0.3rem; }
+        .tag.ok { background: #E3ECE3; color: #2F5A3C; } .tag.mix { background: #F7E9D3; color: #7A4B12; } .tag.act { background: #F6DED8; color: #8C2F1B; }
+        .finding { padding: 1.6rem 0; border-top: 1px solid rgba(44,48,56,0.14); max-width: var(--content-width); }
+        .finding h4 { font-size: 1.12rem; margin-bottom: 0.5rem; }
+        .finding p { margin-bottom: 0.8rem; }
+        .finding strong { color: var(--text-primary); }
+        .audit-page code { font-size: 0.9em; background: rgba(44,48,56,0.06); padding: 0.08em 0.35em; border-radius: 3px; overflow-wrap: anywhere; }
+        .map-scroll { overflow-x: auto; margin: 1.5rem 0 1rem; }
+        .map { border-collapse: separate; border-spacing: 5px; width: 100%; min-width: 680px; font-size: 0.85rem; }
+        .map th { font-weight: 600; text-align: center; padding: 0.3rem; line-height: 1.3; }
+        .map tbody th { text-align: left; }
+        .map td { height: 46px; width: 14%; text-align: center; border-radius: 5px; font-weight: 600; background: #F4F2EF; }
+        .map .new, .key .new { background: #4A6B4D; color: #fff; } .map .proof, .key .proof { background: var(--hero-brown); color: #fff; }
+        .map .cond, .key .cond { background: #fff; color: #3D5A40; box-shadow: inset 0 0 0 2px #8B9A7E; }
+        .key { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; list-style: none; font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1.25rem; }
+        .key i { display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-right: 0.45rem; vertical-align: -2px; background: #E4E0DA; }
+        .asset { margin-top: 1.75rem; }
+        .asset h4 { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .asset pre { background: var(--slate); color: #F2EDE7; border-radius: 8px; padding: 1.25rem; overflow-x: auto; font: 0.84rem/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; max-width: 100%; }
+        .moves { list-style: none; margin: 1rem 0 1.25rem; }
+        .moves li { color: var(--text-secondary); padding: 0.45rem 0; display: grid; grid-template-columns: 7rem 1fr; gap: 0.5rem; }
+        .moves strong { color: var(--text-primary); }
+        @media (max-width: 768px) { .scores { grid-template-columns: 1fr 1fr; } }
+        @media (max-width: 600px) { .checks { grid-template-columns: 1fr; } .bar { grid-template-columns: 6.5rem 1fr 2.6rem; font-size: 0.85rem; gap: 0.6rem; } .brief-bar, .brief-body { padding-left: 1.1rem; padding-right: 1.1rem; } }
+        @media (max-width: 420px) { .scores { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-inner">
+            <span class="nav-name"><a href="/">Liz Micik</a></span>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="/about">About</a></li>
+                <li><a href="/library">Library</a></li>
+                <li><a href="/resources">Resources</a></li>
+                <li><a href="/signal-check">Signal Check</a></li>
+                <li><a href="/#contact" class="nav-cta">Get in Touch</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page header -->
+    <header class="page-header">
+        <div class="page-header-inner">
+            <p class="eyebrow">Work sample</p>
+            <h1>What an AI readiness audit looks like</h1>
+            <p class="intro">I've built and run my own audit of how well AI can find, understand, trust and use a website. Here's what I check, what I found for one client, and what a team gets so they can fix it.</p>
+        </div>
+    </header>
+
+    <main class="audit-page">
+    <section class="about-block" aria-labelledby="check-heading">
+        <div class="about-block-inner">
+            <h2 id="check-heading">What I check</h2>
+            <p>Before an AI agent recommends a company, it has to get through the same four questions a person does. I score every finding against one of them.</p>
+            <div class="checks">
+                <div style="--c:#C4956A"><h3><a href="/library/ai-searchability-find-layer">Find</a></h3><p>Can AI reach your pages, or are you blocking it by accident?</p></div>
+                <div style="--c:#5B7C5E"><h3><a href="/library/ai-understand-brand-visibility">Understand</a></h3><p>Can a machine tell what you do, or only display it?</p></div>
+                <div style="--c:#6B3D2E"><h3><a href="/library/ai-trust-brand-authority">Trust</a></h3><p>When AI decides who to recommend, does the evidence point to you?</p></div>
+                <div style="--c:#8B9A7E"><h3><a href="/library/life-beyond-google">Use</a></h3><p>Can an agent do business with you, or only describe you?</p></div>
+            </div>
+            <p>I also run the same set of questions through ChatGPT, Claude, Perplexity and Google's AI. That shows what AI says about the company today, and it gives everyone a baseline to measure against later.</p>
+        </div>
+    </section>
+
+    <section class="about-block about-block--white" aria-labelledby="found-heading">
+        <div class="about-block-inner wide">
+            <h2 id="found-heading">What I found</h2>
+            <p class="lead">This is from a real client's executive brief. I've taken out the company name and the industry.</p>
+            <div class="brief">
+                <div class="brief-bar">Executive brief excerpt, client and industry redacted</div>
+                <div class="brief-body">
+                    <p class="lead">Overall your brand shows <strong>excellent competitive visibility</strong>. You rank 6th of 120 brands, ahead of every direct competitor. However, when you look closer, you'll see that while you are strongly represented on some AI platforms, you're nearly absent on others. The gap points to <strong>structural and entity-level issues</strong> rather than weak content or authority.</p>
+                    <h4>Live AI visibility at the time of the audit</h4>
+                    <div class="bar"><span>Perplexity</span><i><b style="width:75%"></b></i><span>75%</span></div>
+<div class="bar"><span>Gemini</span><i><b style="width:64%"></b></i><span>64%</span></div>
+<div class="bar"><span>Google AI Overviews</span><i><b style="width:6%"></b></i><span>6%</span></div>
+<div class="bar"><span>ChatGPT</span><i><b style="width:4%"></b></i><span>4%</span></div>
+<div class="bar"><span>Claude</span><i><b style="width:0%"></b></i><span>0%</span></div>
+
+                    <h4>Results for each of the four questions</h4>
+                    <div class="scores">
+                        <div><strong>Find</strong><span class="tag ok">Strong</span><p>Doors wide open. Clean robots.txt and sitemaps, no blockers.</p></div>
+                        <div><strong>Understand</strong><span class="tag act">Act now</span><p>Rich content, almost no structure. Specs live in prose, not schema.</p></div>
+                        <div><strong>Trust</strong><span class="tag mix">Mixed</span><p>Winning on some engines, invisible on others. Indexed under two names.</p></div>
+                        <div><strong>Use</strong><span class="tag act">Act now</span><p>Good quote form for humans. Closed to agents, with no machine-readable path.</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>The three fixes that mattered most</h3>
+            <div class="finding">
+                <h4>Trust: AI thought they were two different companies</h4>
+                <p>Newer platforms used the modern brand name, and older B2B directories used the legal name. Nothing on the site told a machine that they were the same business. That explains most of why one engine cited them 75% of the time and another never did.</p>
+                <p><strong>The fix:</strong> Add Organization schema that connects the two names (<code>alternateName</code> and <code>sameAs</code>), then clean up the old directory listings.</p>
+            </div>
+            <div class="finding">
+                <h4>Understand: the product details were there, but only for people</h4>
+                <p>Specs and services were written as prose, with generic <code>WebPage</code> schema across the whole site. An agent building a comparison could pull about 3 facts about them and 20 about a competitor. They had the products. They hadn't given the machine a way to read them.</p>
+                <p><strong>The fix:</strong> Add <code>Product</code> and <code>Service</code> schema to each page type, with real specs, plus <code>Review</code> schema on the testimonials.</p>
+            </div>
+            <div class="finding">
+                <h4>Use: an agent could describe them but couldn't ask for a quote</h4>
+                <p>The quote form worked well for a person. A challenge question shut agents out, and nothing told an agent what information the company needed. A buyer's agent that's ready to ask for a quote will go to a competitor it can work with.</p>
+                <p><strong>The fix:</strong> Publish a machine-readable list of what goes into a quote, and link product pages to a request path that carries the specs along.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-block" aria-labelledby="handed-heading">
+        <div class="about-block-inner wide">
+            <h2 id="handed-heading">What I hand over</h2>
+            <h3 style="margin-top:0">A decision, for the people who have to make it</h3>
+            <div class="lead">
+                <p>A traditional SEO audit asks what's wrong with the site. I'd rather ask whether the company is working on the right things, so the brief comes first and it's written for the executive. Every area gets one of five answers:</p>
+                <ul class="moves">
+                    <li><strong>Stay</strong><span>It's working, so leave it alone.</span></li>
+                    <li><strong>Change</strong><span>It's the right work, pointed at the wrong target.</span></li>
+                    <li><strong>Stop</strong><span>It used to matter, and it doesn't anymore.</span></li>
+                    <li><strong>Start</strong><span>Nobody's doing it yet, and somebody should.</span></li>
+                    <li><strong>Investigate</strong><span>We don't know enough to decide yet.</span></li>
+                </ul>
+                <p>Then I put the work in order for the next 90 days.</p>
+            </div>
+
+            <h3>A map of what's missing</h3>
+            <p class="lead">Most sites are built from a handful of page types, and an agent looks for the same kinds of facts on each one. This example is based on real client work. Of the 16 squares that need something, only two had anything in them at the start: some basics on the homepage and an address on the contact page.</p>
+            <div class="map-scroll" tabindex="0" role="region" aria-label="Coverage map"><table class="map"><thead><tr><td style="background:none"></td><th scope="col">Core facts</th><th scope="col">Offerings</th><th scope="col">Credentials and proof</th><th scope="col">Insights</th><th scope="col">Q&amp;A</th><th scope="col">Industry</th></tr></thead><tbody><tr><th scope="row">Homepage</th><td class="new">Organization</td><td class="new">Services</td><td class="proof">Company proof</td><td></td><td></td><td></td></tr><tr><th scope="row">Services</th><td class="new">Facts</td><td class="new">Service</td><td class="proof">Certifications</td><td></td><td class="new">FAQ</td><td class="cond">Certification registry</td></tr><tr><th scope="row">Team</th><td class="new">Facts</td><td></td><td class="proof">People</td><td></td><td></td><td></td></tr><tr><th scope="row">Insights</th><td class="new">Facts</td><td></td><td class="proof">Author</td><td class="new">Article</td><td class="cond">FAQ</td><td></td></tr><tr><th scope="row">Contact</th><td class="new">Facts</td><td></td><td></td><td></td><td class="new">Company FAQ</td><td></td></tr></tbody></table></div>
+            <ul class="key">
+                <li><i class="new"></i>Facts and content</li><li><i class="proof"></i>Credentials and proof</li><li><i class="cond"></i>Only where it applies</li><li><i></i>Not needed on that page</li>
+            </ul>
+            <p class="lead">The industry column changes with the business. A manufacturer needs certifications an agent can verify. A professional services firm needs licenses and credentials.</p>
+
+            <h3>Files the team can use</h3>
+            <p class="lead">If you tell a developer to "add schema," you'll get whatever the plugin does. So I write the code and explain each change in the comments. These samples are templates, with placeholders where the CMS fills in the details.</p>
+            <div class="asset"><h4>Find: page structure an agent can follow</h4><p class="lead">WHY comments give the reason. FIX comments show what changes from the current template.</p><pre tabindex="0">&lt;main&gt;
+  &lt;!-- WHY: &lt;main&gt; identifies primary content for agents.
+       Exactly one per page. --&gt;
+  &lt;article&gt;
+    &lt;h1&gt;{{CMS:service_name}}&lt;/h1&gt;
+    &lt;!-- FIX: Current template uses div, not article.
+         Article wrapper enables per-service parsing. --&gt;
+    &lt;section aria-label="Overview"&gt;
+      &lt;h2&gt;What We Do&lt;/h2&gt;
+      &lt;p&gt;{{CMS:service_description}}&lt;/p&gt;
+    &lt;/section&gt;
+  &lt;/article&gt;
+&lt;/main&gt;</pre></div>
+            <div class="asset"><h4>Understand: what the service is and who provides it</h4><p class="lead">Without this, a machine has to guess whether a page is about a service, a product or an article.</p><pre tabindex="0">{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "{{CMS:service_name}}",
+  "description": "{{CMS:service_description}}",
+  "provider": {
+    "@type": "Organization",
+    "@id": "https://yoursite.com/#organization"
+  },
+  "serviceType": "{{CMS:service_category}}",
+  "areaServed": "{{CMS:service_region}}"
+}</pre></div>
+            <div class="asset"><h4>Trust: credentials a machine can check</h4><p class="lead">A team page full of names doesn't prove anything to an agent. This gives it licenses and memberships it can verify.</p><pre tabindex="0">{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "{{CMS:person_name}}",
+  "jobTitle": "{{CMS:person_title}}",
+  "worksFor": { "@id": "https://yoursite.com/#organization" },
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "credentialCategory": "license",
+    "recognizedBy": { "@type": "Organization",
+                      "name": "{{CMS:issuing_body}}" },
+    "identifier": "{{CMS:license_number}}"
+  },
+  "knowsAbout": ["{{CMS:expertise_1}}", "{{CMS:expertise_2}}"],
+  "memberOf": { "@type": "Organization",
+                "name": "{{CMS:association}}" }
+}</pre></div>
+        </div>
+    </section>
+    </main>
+
+    <!-- CTA -->
+    <section class="cta-strip" aria-labelledby="cta-heading" style="background:#fff">
+        <h2 id="cta-heading">Want to talk about it?</h2>
+        <p>I'm not selling this as a product right now, but I'm always happy to talk about the work.</p>
+        <div class="cta-buttons">
+            <a href="/#contact" class="cta-button cta-button--primary">Get in Touch</a>
+            <a href="/library" class="cta-button cta-button--secondary">Read the Library</a>
+        </div>
+    </section>
+
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" class="cookie-banner" role="alert" aria-label="Cookie notice" style="display:none;">
+      <div class="cookie-banner-inner">
+        <p>This site uses cookies to analyze traffic and improve your experience. By continuing to browse, you accept the use of cookies. <a href="/privacy-policy">Privacy Policy</a></p>
+        <button id="cookie-accept" class="cookie-accept" aria-label="Accept cookies">Got it</button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <style>
+.lmf-footer{background:#2C3038;color:#F2EDE7;padding:56px 24px 28px;font-family:'Manrope',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+.lmf-inner{max-width:960px;margin:0 auto;}
+.lmf-top{display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,0.10);}
+.lmf-brand{max-width:300px;}
+.lmf-brand .lmf-wordmark{font-size:1.2rem;font-weight:700;letter-spacing:-0.01em;margin-bottom:10px;color:#F2EDE7;}
+.lmf-brand p{font-size:0.88rem;color:#B8B5B0;line-height:1.6;margin:0;}
+.lmf-cols{display:flex;flex-wrap:wrap;gap:48px;}
+.lmf-col h4{font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.10em;color:#C4956A;margin:0 0 14px;}
+.lmf-col ul{list-style:none;margin:0;padding:0;}
+.lmf-col li{margin-bottom:9px;}
+.lmf-col a{color:#F2EDE7;text-decoration:none;font-size:0.9rem;transition:color 0.18s;}
+.lmf-col a:hover{color:#C4956A;}
+.lmf-bottom{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding-top:22px;}
+.lmf-bottom p{font-size:0.8rem;color:#B8B5B0;margin:0;}
+.lmf-bottom .lmf-legal a{color:#B8B5B0;text-decoration:none;font-size:0.8rem;}
+.lmf-bottom .lmf-legal a:hover{color:#C4956A;}
+.lmf-bottom .lmf-legal span{color:rgba(255,255,255,0.25);margin:0 8px;}
+@media (max-width:640px){.lmf-top{flex-direction:column;gap:32px;}.lmf-cols{gap:32px;}.lmf-bottom{flex-direction:column;align-items:flex-start;}}
+</style>
+<footer class="lmf-footer" role="contentinfo">
+  <div class="lmf-inner">
+    <div class="lmf-top">
+      <div class="lmf-brand">
+        <div class="lmf-wordmark">Liz Micik</div>
+        <p>SEO, content strategy and AI search.</p>
+      </div>
+      <div class="lmf-cols">
+        <div class="lmf-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/about">About</a></li>
+            <li><a href="/library">Library</a></li>
+            <li><a href="/resources">Resources</a></li>
+            <li><a href="/signal-check">Signal Check</a></li>
+          </ul>
+        </div>
+        <div class="lmf-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:info@lizmicik.com">info@lizmicik.com</a></li>
+            <li><a href="https://www.linkedin.com/in/lizmicik" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://google.com/preferences/source?q=lizmicik.com" target="_blank" rel="noopener">Add as a preferred source</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="lmf-bottom">
+      <p>&copy; 2026 Liz Micik. All rights reserved.</p>
+      <p class="lmf-legal">
+        <a href="/privacy-policy">Privacy Policy</a>
+        <span>&middot;</span>
+        <a href="/terms">Terms of Use</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile nav toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        if (navToggle && navLinks) {
+            navToggle.addEventListener('click', () => {
+                navToggle.classList.toggle('active');
+                navLinks.classList.toggle('active');
+                navToggle.setAttribute('aria-expanded',
+                    navToggle.classList.contains('active'));
+            });
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navToggle.classList.remove('active');
+                    navLinks.classList.remove('active');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                });
+            });
+        }
+        // Hide/show nav on scroll
+        let lastScroll = 0;
+        const nav = document.querySelector('.nav');
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            if (currentScroll > 80) {
+                nav.classList.add('nav--shadow');
+            } else {
+                nav.classList.remove('nav--shadow');
+            }
+            if (currentScroll > lastScroll && currentScroll > 200) {
+                nav.classList.add('nav--hidden');
+            } else {
+                nav.classList.remove('nav--hidden');
+            }
+            lastScroll = currentScroll;
+        }, { passive: true });
+        // Cookie banner
+        (function() {
+            var banner = document.getElementById('cookie-banner');
+            var btn = document.getElementById('cookie-accept');
+            if (!banner || !btn) return;
+            if (document.cookie.indexOf('cookie_notice=1') === -1) {
+                banner.style.display = 'block';
+            }
+            btn.addEventListener('click', function() {
+                document.cookie = 'cookie_notice=1;path=/;max-age=' + (60*60*24*365) + ';SameSite=Lax';
+                banner.style.display = 'none';
+            });
+        })();
+    </script>
+</body>
+</html>

@@ -7,14 +7,14 @@
 /blog/*          /library/:splat     301!
 
 # Services on hold (Dec 2026). 302 = temporary. The pages stay in the repo: delete this block to bring them back.
-/audit    /    302!
-/audit.html    /    302!
+/audit    /ai-readiness-audit    302!
+/audit.html    /ai-readiness-audit    302!
 /fractional-director    /    302!
 /fractional-director.html    /    302!
 /actions    /    302!
 /actions.html    /    302!
-/roadmap    /    302!
-/roadmap.html    /    302!
+/roadmap    /ai-readiness-audit    302!
+/roadmap.html    /ai-readiness-audit    302!
 /audit-thank-you    /    302!
 /audit-thank-you.html    /    302!
 /fractional-director-thank-you    /    302!
