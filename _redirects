@@ -6,5 +6,30 @@
 /blog            /library            301!
 /blog/*          /library/:splat     301!
 
-# Roadmap folded into the Fractional Director (Aug 2026). Forced because roadmap.html remains in the repo.
-/roadmap            /fractional-director            301!
+# Services on hold (Dec 2026). 302 = temporary. The pages stay in the repo: delete this block to bring them back.
+/audit    /    302!
+/audit.html    /    302!
+/fractional-director    /    302!
+/fractional-director.html    /    302!
+/actions    /    302!
+/actions.html    /    302!
+/roadmap    /    302!
+/roadmap.html    /    302!
+/audit-thank-you    /    302!
+/audit-thank-you.html    /    302!
+/fractional-director-thank-you    /    302!
+/fractional-director-thank-you.html    /    302!
+/actions-thank-you    /    302!
+/actions-thank-you.html    /    302!
+/roadmap-thank-you    /    302!
+/roadmap-thank-you.html    /    302!
+
+# Unfinished drafts that were publicly reachable.
+/library/ai-deadlines-scorecard-DRAFT    /library    302!
+/library/ai-deadlines-scorecard-DRAFT.html    /library    302!
+/library/ai-deadlines-scorecard-draft    /library    302!
+/library/ai-deadlines-scorecard-draft.html    /library    302!
+/library/life-after-google-DRAFT    /library    302!
+/library/life-after-google-DRAFT.html    /library    302!
+/library/life-after-google-draft    /library    302!
+/library/life-after-google-draft.html    /library    302!

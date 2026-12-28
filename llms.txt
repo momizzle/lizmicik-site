@@ -1,0 +1,27 @@
+# Liz Micik
+
+> Liz Micik is an SEO and AI search leader with 28 years in SEO and content strategy. She writes about how websites are evolving into knowledge that AI agents can read and act on, and she created the Find / Understand / Trust / Use framework.
+
+## Start here
+
+- [Home](https://lizmicik.com/): where Liz thinks websites are going, and the four-layer framework
+- [About](https://lizmicik.com/about): her point of view, how she works and where she has been
+
+## Library
+
+- [If Your Website's Invisible to AI You Lose. Period.](https://lizmicik.com/library/ai-searchability-find-layer): Only 65% of B2B sites are findable by AI crawlers. Learn the 4 ways you are keeping yourself invisible, what it's costing you and what you can do to be seen.
+- [AI Doesn't Trust Your Brand. Here's What That Costs You](https://lizmicik.com/library/ai-trust-brand-authority): Is your brand authority at risk? Here are the trust signals you need to check to ensure AI can confidently mention or cite your site in its answers.
+- [Why Doesn't AI Understand Your Business?](https://lizmicik.com/library/ai-understand-brand-visibility): 3 out of 4 B2B firms get zero verifiable facts from AI. Learn why AI defaults to generic descriptions and what the UNDERSTAND layer reveals about your visibility.
+- [You Can't Manage What You Can't Measure About AI, or Can You?](https://lizmicik.com/library/ai-visibility-measurement-frame): When only 14% of companies are tracking their AI visibility, the tools gap takes a lot of the blame, but there's a management gap to fill as well.
+- [Which of these AI Visibility Tools Work?](https://lizmicik.com/library/ai-visibility-measurement-free-tools): 75% of these 28 free and freemium AI visibility tools failed these 4 transparency questions but more importantly, are they telling you what you need to know?
+- [The Paid AI Visibility Stack: Can One Tool Do All Three Jobs?](https://lizmicik.com/library/ai-visibility-measurement-paid-stack): A buyer's guide to the three stages of AI visibility work — diagnose, fix, measure — and how to pick the paid stack that fits your team and budget.
+- [The AI Block That Can Quietly Delete You From Google](https://lizmicik.com/library/cloudflare-ai-crawler-trap): On September 15, Cloudflare turns on new defaults that block AI crawlers for many sites. Block AI the wrong way and you can vanish from Google too. Here is the trap, and the check to run first.
+- [Life Beyond Google: The USE Layer of Agent Readiness](https://lizmicik.com/library/life-beyond-google): The USE layer of the Find/Understand/Trust framework. AI agents are moving from reading your site to acting on it. The new vocabulary — APIs, MCPs, A2A protocols, /.well-known/ — maps to decisions you have made before. Here is what to look at on your own site and what to decide before your platform vendors decide for you.
+- [What is AI Search Engine Optimization?](https://lizmicik.com/library/new-old-search-definitions): Can you spot the real ROI saving business decisions among a jumble of GEO or AEO or AI SEO or LLM optimization promises? Here are a few tips to start with.
+- [The Proxy Buyer: The AI That Decides If You Make the Shortlist](https://lizmicik.com/library/the-proxy-buyer): There's a new buyer in every B2B deal, and it's not human. An AI proxy buyer finds, ranks, and shortlists firms before the human is ever involved. Here's how to be the firm it can confirm instead of the one it skips.
+
+## Free tools
+
+- [Signal Check](https://lizmicik.com/signal-check): shows what four AI platforms say about a business
+- [Agent-Readiness Checklist](https://lizmicik.com/agent-readiness-checklist): twelve questions across the four layers
+- [Resources](https://lizmicik.com/resources): downloads and reference sheets

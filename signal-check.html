@@ -13,6 +13,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Signal Check — Can AI Agents Read Your Business? | Liz Micik</title>
+    <link rel="canonical" href="https://lizmicik.com/signal-check">
   <meta name="description" content="See exactly what ChatGPT, Perplexity, Claude, and Google's AI say when someone asks about your company. Free Signal Check by Liz Micik.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -791,11 +792,10 @@
   <section class="audit-cta" id="audit-cta">
     <div class="container">
       <div class="audit-cta-card">
-        <div class="audit-cta-eyebrow">Full Independent SEO & AI Search Review</div>
-        <h2>Ready to Start Improving Your Score?</h2>
-        <p class="cta-body">We'll evaluate your site across 30 dimensions and show you exactly what's keeping your score down. You'll learn how easily AI agents can find you, understand your key content, and trust your authority, and what you can do to improve each of those.</p>
-        <p class="cta-details">You'll receive an interactive report with prioritized findings, an executive summary, and a step-by-step improvement roadmap including quick wins.</p>
-        <a href="/audit" class="audit-cta-btn">Learn More About the AI Readiness Audit</a>
+        <div class="audit-cta-eyebrow">Free &middot; Two minutes</div>
+        <h2>Want to see where to start?</h2>
+        <p class="cta-body">Twelve quick questions will show you whether AI agents can find, understand, trust and use your website, and which gaps to look at first.</p>
+        <a href="/agent-readiness-checklist" class="audit-cta-btn">Take the Agent-Readiness Checklist</a>
       </div>
     </div>
   </section>
@@ -827,24 +827,16 @@
     <div class="lmf-top">
       <div class="lmf-brand">
         <div class="lmf-wordmark">Liz Micik</div>
-        <p>Helping businesses transition human websites to usable, agentic websites.</p>
+        <p>SEO, content strategy and AI search.</p>
       </div>
       <div class="lmf-cols">
-        <div class="lmf-col">
-          <h4>Services</h4>
-          <ul>
-            <li><a href="/signal-check">Signal Check</a></li>
-            <li><a href="/audit">Independent SEO &amp; AI Search Review</a></li>
-            <li><a href="/fractional-director">Fractional Director</a></li>
-            <li><a href="/actions">Agent Readiness Actions</a></li>
-          </ul>
-        </div>
         <div class="lmf-col">
           <h4>Explore</h4>
           <ul>
             <li><a href="/about">About</a></li>
             <li><a href="/library">Library</a></li>
             <li><a href="/resources">Resources</a></li>
+            <li><a href="/signal-check">Signal Check</a></li>
           </ul>
         </div>
         <div class="lmf-col">
@@ -1093,13 +1085,13 @@
       const totalScore = scoring.totalScore;
 
       if (totalFacts === 0) {
-        body.innerHTML = `Across all four AI platforms, <strong>not a single verifiable fact</strong> was cited about your business. No founding year, no team size, no named clients, no awards. Every response was generated from vibes &mdash; plausible-sounding descriptions with nothing behind them. That means when someone asks an AI to recommend a <strong>${escapeHtml(primaryKeyword)}</strong> provider, AI has nothing concrete to point to. The full Independent SEO & AI Search Review identifies exactly which signals are missing and what to fix first.`;
+        body.innerHTML = `Across all four AI platforms, <strong>not a single verifiable fact</strong> was cited about your business. No founding year, no team size, no named clients, no awards. Every response was generated from vibes &mdash; plausible-sounding descriptions with nothing behind them. That means when someone asks an AI to recommend a <strong>${escapeHtml(primaryKeyword)}</strong> provider, AI has nothing concrete to point to. The free Agent-Readiness Checklist will help you see where to start.`;
       } else if (totalScore < 0) {
-        body.innerHTML = `AI agents produced <strong>more hedges than facts</strong> about your business. That means the dominant signal is uncertainty &mdash; "appears to be," "limited information," "I'd recommend checking." When AI agents aren't sure about you, they don't recommend you. The full Independent SEO & AI Search Review maps exactly where these gaps are across all four layers: Find, Understand, Trust, and Use.`;
+        body.innerHTML = `AI agents produced <strong>more hedges than facts</strong> about your business. That means the dominant signal is uncertainty &mdash; "appears to be," "limited information," "I'd recommend checking." When AI agents aren't sure about you, they don't recommend you. The free Agent-Readiness Checklist will help you see where to start.`;
       } else if (totalFacts <= 4) {
-        body.innerHTML = `AI agents found <strong>a few facts</strong> about your business, but the coverage is thin and inconsistent across platforms. Some know more than others. The full Independent SEO & AI Search Review identifies which signals are reaching which platforms &mdash; and which aren't &mdash; across all four layers of the framework.`;
+        body.innerHTML = `AI agents found <strong>a few facts</strong> about your business, but the coverage is thin and inconsistent across platforms. Some know more than others. The free Agent-Readiness Checklist will help you see where to start.`;
       } else {
-        body.innerHTML = `AI agents can cite <strong>real facts</strong> about your business &mdash; that's better than most. But are they citing the <em>right</em> facts? The ones that win recommendations? The full Independent SEO & AI Search Review goes beyond what AI knows to test whether it trusts you enough to recommend you, across all four layers of the framework.`;
+        body.innerHTML = `AI agents can cite <strong>real facts</strong> about your business &mdash; that's better than most. But are they citing the <em>right</em> facts? The ones that win recommendations? The free Agent-Readiness Checklist will help you see where to start.`;
       }
     }
 
@@ -1189,16 +1181,16 @@
 
       if (gap > 20) {
         document.getElementById('benchmark-gap-headline').textContent = 'There\'s a significant gap here';
-        gapBody.textContent = bench.titanName + ' scores ' + gap + ' points higher than you across all four AI platforms. That\'s the difference between AI agents recommending them and hedging about you. The good news: this gap is closable. The full Independent SEO & AI Search Review maps exactly where your signals are missing and what to fix first.';
+        gapBody.textContent = bench.titanName + ' scores ' + gap + ' points higher than you across all four AI platforms. That\'s the difference between AI agents recommending them and hedging about you. The good news: this gap is closable. The free Agent-Readiness Checklist will help you see where to start.';
       } else if (gap > 8) {
         document.getElementById('benchmark-gap-headline').textContent = 'Room to improve';
-        gapBody.textContent = bench.titanName + ' leads you by ' + gap + ' points. That gap means AI agents cite more verifiable facts about them — more founding dates, team sizes, client names, awards. Every fact they have that you don\'t is a missed opportunity for recommendation. The full Audit identifies exactly which facts to surface.';
+        gapBody.textContent = bench.titanName + ' leads you by ' + gap + ' points. That gap means AI agents cite more verifiable facts about them — more founding dates, team sizes, client names, awards. Every fact they have that you don\'t is a missed opportunity for recommendation. The free Agent-Readiness Checklist will help you see where to start.';
       } else if (gap > 0) {
         document.getElementById('benchmark-gap-headline').textContent = 'You\'re closer than most';
-        gapBody.textContent = 'Only ' + gap + ' points separate you from ' + bench.titanName + '. That\'s strong — but in AI-driven search, small edges compound. The full Audit digs into which specific signals are missing and how to close the remaining gap.';
+        gapBody.textContent = 'Only ' + gap + ' points separate you from ' + bench.titanName + '. That\'s strong — but in AI-driven search, small edges compound. The free Agent-Readiness Checklist will help you see where to start.';
       } else {
         document.getElementById('benchmark-gap-headline').textContent = 'You\'re outperforming the benchmark';
-        gapBody.textContent = 'You\'re scoring as well or better than ' + bench.titanName + ' in your industry. That\'s impressive and rare. The full Audit can help you maintain this edge and identify emerging AI surfaces where competitors might catch up.';
+        gapBody.textContent = 'You\'re scoring as well or better than ' + bench.titanName + ' in your industry. That\'s impressive and rare. The free Agent-Readiness Checklist will help you see where to start.';
       }
     }
 
@@ -1237,16 +1229,16 @@
 
       if (totalFacts === 0) {
         headline.textContent = 'AI agents don\u2019t know you yet';
-        body.textContent = 'Across all four platforms, not a single verifiable fact was cited about your business. No founding year, no team size, no named clients. When AI agents don\u2019t know you, they can\u2019t recommend you. The full Independent SEO & AI Search Review identifies exactly which signals are missing and what to fix first.';
+        body.textContent = 'Across all four platforms, not a single verifiable fact was cited about your business. No founding year, no team size, no named clients. When AI agents don\u2019t know you, they can\u2019t recommend you. The free Agent-Readiness Checklist will help you see where to start.';
       } else if (totalScore < 0) {
         headline.textContent = 'More hedges than facts';
-        body.textContent = 'AI agents produced more disclaimers than verifiable facts about your business. The dominant signal is uncertainty. When AI isn\u2019t sure about you, it doesn\u2019t recommend you. The full Audit maps exactly where these gaps are and how to close them.';
+        body.textContent = 'AI agents produced more disclaimers than verifiable facts about your business. The dominant signal is uncertainty. When AI isn\u2019t sure about you, it doesn\u2019t recommend you. The free Agent-Readiness Checklist will help you see where to start.';
       } else if (totalFacts <= 4) {
         headline.textContent = 'AI knows a little, but not enough';
-        body.textContent = 'A few facts surfaced, but the coverage is thin and inconsistent across platforms. Some AI agents know more than others. The full Audit identifies which signals are reaching which platforms and which aren\u2019t, across 30 diagnostic dimensions.';
+        body.textContent = 'A few facts surfaced, but the coverage is thin and inconsistent across platforms. Some AI agents know more than others. The free Agent-Readiness Checklist will help you see where to start.';
       } else {
         headline.textContent = 'A solid start';
-        body.textContent = 'AI agents can cite real facts about your business. That\u2019s better than most. But are they citing the right facts? The ones that win recommendations? The full Audit goes beyond what AI knows to test whether it trusts you enough to recommend you.';
+        body.textContent = 'AI agents can cite real facts about your business. That\u2019s better than most. But are they citing the right facts? The ones that win recommendations? The free Agent-Readiness Checklist will help you see where to start.';
       }
     }
 
@@ -1303,11 +1295,11 @@
 
           document.getElementById('benchmark-gap-headline').textContent = 'You vs. ' + displayComp;
           if (compTotal > yourTotal) {
-            gapBody.textContent = displayComp + ' scores ' + (compTotal - yourTotal) + ' points higher than you. They have more verifiable facts in AI responses — which means AI agents are more likely to recommend them. The full Audit shows you exactly how to close this gap.';
+            gapBody.textContent = displayComp + ' scores ' + (compTotal - yourTotal) + ' points higher than you. They have more verifiable facts in AI responses — which means AI agents are more likely to recommend them. The free Agent-Readiness Checklist will help you see where to start.';
           } else if (compTotal < yourTotal) {
-            gapBody.textContent = 'You\'re outscoring ' + displayComp + ' by ' + (yourTotal - compTotal) + ' points. You have the edge in AI signals, but don\'t get complacent — the full Audit ensures you maintain and extend that lead.';
+            gapBody.textContent = 'You\'re outscoring ' + displayComp + ' by ' + (yourTotal - compTotal) + ' points. You have the edge in AI signals, but don\'t get complacent.';
           } else {
-            gapBody.textContent = 'You and ' + displayComp + ' are tied. That means neither of you has a decisive AI signals advantage yet. The full Audit can help you break ahead.';
+            gapBody.textContent = 'You and ' + displayComp + ' are tied. That means neither of you has a decisive AI signals advantage yet. The free Agent-Readiness Checklist will help you see where to start.';
           }
         }
 
@@ -1367,18 +1359,8 @@
       document.getElementById('hidden-level').value = document.getElementById('level-text')?.textContent || '';
       document.getElementById('hidden-competitor').value = competitorUrl || '';
 
-      // 1. Subscribe to Kit (ConvertKit) via serverless proxy
-      fetch('/api/subscribe-kit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: email, name: name })
-      })
-      .then(res => {
-        if (!res.ok) console.warn('Kit subscription returned status:', res.status);
-        return res.json();
-      })
-      .then(data => console.log('Kit subscription:', data.success ? 'OK' : data.error))
-      .catch(err => console.warn('Kit subscription error (non-blocking):', err));
+      // Kit list signup removed Dec 2026: the nurture emails sell services that are on hold.
+      // To restore it, see this file's git history before 2026-12-28.
 
       // 2. Send personalized results email via Resend
       const benchmarkPayload = lastBenchmarkData ? {
@@ -1525,16 +1507,16 @@
 
       if (gap > 20) {
         document.getElementById('benchmark-gap-headline').textContent = 'There\'s a significant gap here';
-        gapBody.textContent = benchmarkData.titanName + ' scores ' + gap + ' points higher than you across all four AI platforms. That\'s the difference between AI agents recommending them and hedging about you. The good news: this gap is closable. The full Independent SEO & AI Search Review maps exactly where your signals are missing and what to fix first.';
+        gapBody.textContent = benchmarkData.titanName + ' scores ' + gap + ' points higher than you across all four AI platforms. That\'s the difference between AI agents recommending them and hedging about you. The good news: this gap is closable. The free Agent-Readiness Checklist will help you see where to start.';
       } else if (gap > 8) {
         document.getElementById('benchmark-gap-headline').textContent = 'Room to improve';
-        gapBody.textContent = benchmarkData.titanName + ' leads you by ' + gap + ' points. That gap means AI agents cite more verifiable facts about them — more founding dates, team sizes, client names, awards. Every fact they have that you don\'t is a missed opportunity for recommendation. The full Audit identifies exactly which facts to surface.';
+        gapBody.textContent = benchmarkData.titanName + ' leads you by ' + gap + ' points. That gap means AI agents cite more verifiable facts about them — more founding dates, team sizes, client names, awards. Every fact they have that you don\'t is a missed opportunity for recommendation. The free Agent-Readiness Checklist will help you see where to start.';
       } else if (gap > 0) {
         document.getElementById('benchmark-gap-headline').textContent = 'You\'re closer than most';
-        gapBody.textContent = 'Only ' + gap + ' points separate you from ' + benchmarkData.titanName + '. That\'s strong — but in AI-driven search, small edges compound. The full Audit digs into which specific signals are missing and how to close the remaining gap.';
+        gapBody.textContent = 'Only ' + gap + ' points separate you from ' + benchmarkData.titanName + '. That\'s strong — but in AI-driven search, small edges compound. The free Agent-Readiness Checklist will help you see where to start.';
       } else {
         document.getElementById('benchmark-gap-headline').textContent = 'You\'re outperforming the benchmark';
-        gapBody.textContent = 'You\'re scoring as well or better than ' + benchmarkData.titanName + ' in your industry. That\'s impressive and rare. The full Audit can help you maintain this edge and identify emerging AI surfaces where competitors might catch up.';
+        gapBody.textContent = 'You\'re scoring as well or better than ' + benchmarkData.titanName + ' in your industry. That\'s impressive and rare. The free Agent-Readiness Checklist will help you see where to start.';
       }
 
       // Scroll to scorecard

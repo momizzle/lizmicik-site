@@ -176,9 +176,9 @@ function buildEmailHtml({ url, keyword, scoring, responses, benchmark }) {
 
         <!-- CTA -->
         <div style="text-align: center; padding: 8px 0 16px;">
-          <h2 style="font-family: 'Lora', Georgia, serif; font-size: 20px; color: #2C3038; margin: 0 0 8px;">Want to improve this score?</h2>
-          <p style="font-size: 14px; color: #6b7280; margin: 0 0 20px; line-height: 1.6;">The Agent Readiness Audit evaluates your site across 44 checkpoints spanning all four layers &mdash; Find, Understand, Trust, and Use &mdash; and shows you exactly what to fix. You get a step-by-step improvement roadmap including quick wins.</p>
-          <a href="https://lizmicik.com/audit.html" style="display: inline-block; background: #B07D4F; color: #ffffff; font-weight: 600; font-size: 15px; padding: 14px 32px; border-radius: 6px; text-decoration: none;">Get My Readiness Audit</a>
+          <h2 style="font-family: 'Lora', Georgia, serif; font-size: 20px; color: #2C3038; margin: 0 0 8px;">Want to see where to start?</h2>
+          <p style="font-size: 14px; color: #6b7280; margin: 0 0 20px; line-height: 1.6;">Twelve quick questions will show you whether AI agents can find, understand, trust and use your website, and which gaps to look at first.</p>
+          <a href="https://lizmicik.com/agent-readiness-checklist" style="display: inline-block; background: #B07D4F; color: #ffffff; font-weight: 600; font-size: 15px; padding: 14px 32px; border-radius: 6px; text-decoration: none;">Take the Free Checklist</a>
         </div>
 
       </div>
@@ -186,7 +186,7 @@ function buildEmailHtml({ url, keyword, scoring, responses, benchmark }) {
 
     <!-- Footer -->
     <div style="text-align: center; padding: 24px 0; font-size: 12px; color: #9ca3af;">
-      <p style="margin: 0 0 4px;">Liz Micik &middot; AI Readiness &amp; Agent Strategy</p>
+      <p style="margin: 0 0 4px;">Liz Micik &middot; SEO &amp; AI Search Leader</p>
       <p style="margin: 0;"><a href="https://lizmicik.com" style="color: #B07D4F; text-decoration: none;">lizmicik.com</a></p>
     </div>
 
